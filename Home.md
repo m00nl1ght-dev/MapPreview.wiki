@@ -7,4 +7,4 @@ It can be used like this:
         <includeInPreviews>true</includeInPreviews>
     </li>
 </modExtensions>
-```Welcome to the MapPreview wiki!
+```
