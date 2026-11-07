@@ -10,3 +10,12 @@ It can be used like this:
     </li>
 </modExtensions>
 ```
+
+There is also a DefModExtension for terrains, allowing mod developers to override the color the terrain will have in previews.
+It can be used like this:
+
+<modExtensions>
+    <li Class="MapPreview.TerrainProperties">
+        <colorInPreview>(0.5,0.6,0.7)</colorInPreview>
+    </li>
+</modExtensions>
